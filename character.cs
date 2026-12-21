@@ -1,3 +1,4 @@
+
 using System;
 
 public interface IFlyable
@@ -39,13 +40,18 @@ public class Mage : Character, IFlyable
     }
 }
 
-public static void Main()
+public class Program
 {
-    Character c1= new Character();
-    Warrior w1= new Warrior();
-    Mage m1= new Mage();
-    c1.Attack();
-    w1.Attack();
-    m1.Attack();
-    m1.Heal();
+    public static void Main()
+    {
+        Character c1 = new Character();
+        Warrior w1 = new Warrior();
+        Mage m1 = new Mage();
+
+        c1.Attack();
+        w1.Attack();
+        m1.Attack();
+        m1.Heal();
+        m1.Fly();
+    }
 }
