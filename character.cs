@@ -1,13 +1,40 @@
-use system ;
+using System;
 
-class character {
-	public static voidAttack() (Console.Writeline("character attacks"));}
-	static bool isFLyable=true;
+public interface IFlyable
+{
+    void Fly();
+}
 
-	class Warrior:character{
-		public static voidAttack() (Console.WriteLine("Warrior attacks with a sword "));}
+public class Character
+{
+    public virtual void Attack()
+    {
+        Console.WriteLine("Character attacks.");
+    }
+}
 
+public class Warrior : Character
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Warrior attacks with a sword.");
+    }
+}
 
-		class Mage:character {
-		public static voidAttack() (Console.Writeline("Mage has abililty to heal:")); }
+public class Mage : Character, IFlyable
+{
+    public override void Attack()
+    {
+        Console.WriteLine("Mage attacks with a spell.");
+    }
 
+    public void Fly()
+    {
+        Console.WriteLine("Mage flies using magic.");
+    }
+
+    public void Heal()
+    {
+        Console.WriteLine("Mage heals an ally.");
+    }
+}
