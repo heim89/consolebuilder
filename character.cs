@@ -38,3 +38,14 @@ public class Mage : Character, IFlyable
         Console.WriteLine("Mage heals an ally.");
     }
 }
+
+public static void Main()
+{
+    Character c1= new Character();
+    Warrior w1= new Warrior();
+    Mage m1= new Mage();
+    c1.Attack();
+    w1.Attack();
+    m1.Attack();
+    m1.Heal();
+}
