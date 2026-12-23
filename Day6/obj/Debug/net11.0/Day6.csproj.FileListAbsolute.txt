@@ -1,0 +1,17 @@
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.exe
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.deps.json
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.runtimeconfig.json
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.runtimeconfig.dev.json
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.dll
+E:\consolebuilder\Day6\bin\Debug\net11.0\Day6.pdb
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.GeneratedMSBuildEditorConfig.editorconfig
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.AssemblyInfoInputs.cache
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.AssemblyInfo.cs
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.csproj.CoreCompileInputs.cache
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.sourcelink.json
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.dll
+E:\consolebuilder\Day6\obj\Debug\net11.0\refint\Day6.dll
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.pdb
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.genruntimeconfig.cache
+E:\consolebuilder\Day6\obj\Debug\net11.0\ref\Day6.dll
+E:\consolebuilder\Day6\obj\Debug\net11.0\Day6.csproj.Up2Date
