@@ -1,4 +1,4 @@
-=
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,11 +7,13 @@ class Program
 {
     static void Main()
     {
-        var studentService = new StudentService();
+        StudentService studentService = new StudentService();
 
-        var filteredStudents = studentService.FilterData();
+        List<StudentService.Student> filteredStudents =
+            studentService.FilterData();
 
         Console.WriteLine("CS Department Students:");
+        Console.WriteLine("-----------------------");
 
         foreach (var student in filteredStudents)
         {
@@ -24,16 +26,25 @@ class Program
 
 public class StudentService
 {
-    // Record is a reference type introduced in C# 9.
-    // It provides value-based equality and reduces boilerplate code.
+    // Record: Reference type introduced in C# 9.
+    // Provides value-based equality and reduces boilerplate code.
     // Positional records automatically generate properties and constructors.
 
     // DTO (Data Transfer Object) records
-    public record Student(int Id, string Name, string Department, int Age, double GPA);
+    public record Student(
+        int Id,
+        string Name,
+        string Department,
+        int Age,
+        double GPA
+    );
 
-    public record CourseEnrollment(int StudentId, string CourseName);
+    public record CourseEnrollment(
+        int StudentId,
+        string CourseName
+    );
 
-    // Returns all student records
+    // Returns a list of all students.
     public List<Student> GetStudents()
     {
         return new List<Student>
@@ -48,7 +59,7 @@ public class StudentService
         };
     }
 
-    // Returns course enrollment records
+    // Returns course enrollment records.
     public List<CourseEnrollment> GetCourseEnrollments()
     {
         return new List<CourseEnrollment>
@@ -61,13 +72,14 @@ public class StudentService
         };
     }
 
-    // Filters students belonging to CS department
+    // Filters students belonging to the CS department using LINQ.
     public List<Student> FilterData()
     {
-        var students = GetStudents();
+        List<Student> students = GetStudents();
 
-        var csStudents = students.Where(s => s.Department == "CS"); // get Type of IEnumerable<Student>
+        IEnumerable<Student> csStudents =
+            students.Where(student => student.Department == "CS");
 
-        return csStudents.ToList();//ToList() converts IEnumerable<Student> to List<Student>
+        return csStudents.ToList();
     }
 }
